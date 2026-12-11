@@ -1,0 +1,21 @@
+{
+  "short_name": "Fesan Club",
+  "name": "FESAN SPORTS CLUB - AI Powered Enterprise Platform",
+  "icons": [
+    {
+      "src": "/FeSan-SportsClub/pwa-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/FeSan-SportsClub/pwa-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/FeSan-SportsClub/",
+  "background_color": "#0A0A0A",
+  "theme_color": "#D4AF37",
+  "display": "standalone",
+  "orientation": "portrait"
+}
