@@ -15,12 +15,12 @@
   <a href="https://www.linkedin.com/in/fenilbp2301/"><img src="https://img.shields.io/badge/Built%20by-Fenil%20Patel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
-> An AI-ready, mobile-first platform for **FESAN Sports Club**, Althan, Surat. Players book courts by time slot, join tournaments and earn loyalty rewards; the club manages memberships, wallet, waiting lists and payments from one place.
+> An AI-ready, mobile-first platform for **FESAN Sports Club** — a premium 8-ball pool lounge in Althan, Surat. Players book pool tables by time slot, join tournaments and earn loyalty rewards; the club manages memberships, wallet, waiting lists and payments from one place.
 
 ## ✨ Highlights
 
 <table>
-<tr><td width="50%" valign="top"><h3>🗓️ Slot Booking</h3>Pick a sport, court and time slot in a few taps — built mobile-first.</td><td width="50%" valign="top"><h3>⏳ Waiting Lists</h3>Full slot? Join the waitlist and get the spot when it frees up.</td></tr>
+<tr><td width="50%" valign="top"><h3>🗓️ Slot Booking</h3>Pick a pool table and time slot in a few taps — built mobile-first.</td><td width="50%" valign="top"><h3>⏳ Waiting Lists</h3>Full slot? Join the waitlist and get the spot when it frees up.</td></tr>
 <tr><td width="50%" valign="top"><h3>🏆 Tournaments</h3>Create events, register players and track fixtures.</td><td width="50%" valign="top"><h3>🎁 Wallet & Loyalty</h3>Wallet balance, reward points and member offers.</td></tr>
 <tr><td width="50%" valign="top"><h3>💬 WhatsApp + UPI</h3>Booking confirmations on WhatsApp and UPI QR payments.</td><td width="50%" valign="top"><h3>📊 Club CRM</h3>Memberships, customers and bookings in one dashboard.</td></tr>
 </table>
