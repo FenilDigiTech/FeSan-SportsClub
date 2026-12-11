@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:84cc16,100:10b981&height=200&section=header&text=FeSan%20Sports%20Club&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Sports%20Club%20ERP%2C%20CRM%20%26%20Booking%20Platform&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:84cc16,100:10b981&height=200&section=header&text=FeSan%20Sports%20Club&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Sports%20Club%20ERP%2C%20CRM%20and%20Booking%20Platform&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
 </p>
 
 <p align="center">
